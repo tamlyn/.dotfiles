@@ -2,11 +2,12 @@
 
 Just some settings and configs I use when setting up a new machine.
 
-Execute with
+`mise.toml` declares packages, symlinks, macOS defaults and the login shell. Set up a new machine with
 
-    bash <(curl -s https://raw.githubusercontent.com/tamlyn/.dotfiles/master/provision.sh)
+    curl -fsSL https://mise.run | sh
+    ~/.local/bin/mise bootstrap --from https://github.com/tamlyn/.dotfiles.git --from-dir ~/.dotfiles
 
-This installs mise and runs `mise bootstrap` against `mise.toml`, which declares packages, symlinks, macOS defaults and the login shell. Re-run `mise bootstrap` from `~/.dotfiles` after changing it.
+The checkout must live at `~/.dotfiles` because the symlinks point there. Afterwards, re-run `mise bootstrap` from `~/.dotfiles` to apply changes.
 
 ## Manual steps
 
