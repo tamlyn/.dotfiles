@@ -37,3 +37,20 @@
 	smudge = git-lfs smudge -- %f
 	process = git-lfs filter-process
 	required = true
+[safe]
+	directory = /Users/tamlyn/projects/formore/formore/backend/graphql-service
+	directory = /Users/tamlyn/projects/formore/formore/backend/graphql-service
+	directory = /Users/tamlyn/projects/formore/formore/backend/graphql-service
+	directory = /Users/tamlyn/projects/formore/formore/backend/graphql-service
+	directory = /Users/tamlyn/projects/formore/formore/backend/graphql-service
+	directory = /Users/tamlyn/projects/formore/formore/backend/graphql-service
+	directory = /Users/tamlyn/projects/formore/formore/backend/graphql-service
+	directory = /Users/tamlyn/projects/formore/formore/backend/graphql-service
+	directory = /Users/tamlyn/projects/formore/formore/backend/graphql-service
+	directory = /Users/tamlyn/projects/formore/formore/backend/graphql-service
+[credential "https://github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential

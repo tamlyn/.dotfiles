@@ -1,3 +1,4 @@
+android-studio
 asdf
 autojump
 awscli
@@ -9,6 +10,7 @@ gh
 git
 git-crypt
 git-lfs
+gpg
 imagemagick
 jq
 micro

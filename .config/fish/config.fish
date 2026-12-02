@@ -1,3 +1,7 @@
+# The following lines were added by Docker Desktop to add commands to your PATH.
+export PATH="$PATH:/Users/tamlyn/.docker/bin"
+# End of Docker Desktop section.
+
 set --export EDITOR micro
 
 thefuck --alias | source
@@ -26,3 +30,10 @@ set -gx PATH $ANDROID_HOME/tools/bin $PATH;
 set -gx PATH $ANDROID_HOME/platform-tools $PATH;
 set -gx PATH $ANDROID_HOME/emulator $PATH
 set -gx PATH /Applications/WebStorm.app/Contents/MacOS $PATH
+
+# Added by Antigravity
+fish_add_path /Users/tamlyn/.antigravity/antigravity/bin
+
+
+# Added by Antigravity CLI installer
+set -gx PATH "/Users/tamlyn/.local/bin" $PATH

@@ -1,3 +1,5 @@
 .idea
 .envrc
 .tamlyn/
+
+**/.claude/settings.local.json

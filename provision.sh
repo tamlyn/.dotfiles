@@ -37,4 +37,4 @@ chsh -s $(which fish)
 brew install --cask google-chrome
 
 xargs brew install < brew-packages.txt
-xargs brew install --cash < brew-casks.txt
+xargs brew install --cash --no-quarantine < brew-casks.txt
