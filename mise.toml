@@ -1,0 +1,109 @@
+[bootstrap.packages]
+"brew:autojump" = "latest"
+"brew:awscli" = "latest"
+"brew:direnv" = "latest"
+"brew:ffmpeg" = "latest"
+"brew:fish" = "latest"
+"brew:fx" = "latest"
+"brew:gh" = "latest"
+"brew:git" = "latest"
+"brew:git-crypt" = "latest"
+"brew:git-lfs" = "latest"
+"brew:gnupg" = "latest"
+"brew:ios-deploy" = "latest"
+"brew:imagemagick" = "latest"
+"brew:jq" = "latest"
+"brew:micro" = "latest"
+"brew:openssl@3" = "latest"
+"brew:pstree" = "latest"
+"brew:thefuck" = "latest"
+"brew:tree" = "latest"
+"brew:unzip" = "latest"
+"brew:watch" = "latest"
+"brew:watchman" = "latest"
+
+"brew-cask:android-studio" = "latest"
+"brew-cask:cyberduck" = "latest"
+"brew-cask:disk-inventory-x" = "latest"
+"brew-cask:docker" = "latest"
+"brew-cask:google-chrome" = "latest"
+"brew-cask:iterm2" = "latest"
+"brew-cask:karabiner-elements" = "latest"
+"brew-cask:keybase" = "latest"
+"brew-cask:maccy" = "latest"
+"brew-cask:microsoft-excel" = "latest"
+"brew-cask:middleclick" = "latest"
+"brew-cask:monitorcontrol" = "latest"
+"brew-cask:ngrok" = "latest"
+"brew-cask:notunes" = "latest"
+"brew-cask:pycharm-ce" = "latest"
+"brew-cask:spotify" = "latest"
+"brew-cask:steam" = "latest"
+"brew-cask:visual-studio-code" = "latest"
+"brew-cask:vlc" = "latest"
+"brew-cask:webstorm" = "latest"
+
+# Sources default to the same path under ~/.dotfiles
+[dotfiles]
+"~/.gitconfig" = {}
+"~/.gitignore" = {}
+"~/.config/fish" = {}
+"~/.config/karabiner" = {}
+
+[bootstrap.user]
+login_shell = "fish"
+
+[bootstrap.macos.defaults.NSGlobalDomain]
+AppleShowScrollBars = "Always"
+NSNavPanelExpandedStateForSaveMode = true
+NSNavPanelExpandedStateForSaveMode2 = true
+NSAutomaticQuoteSubstitutionEnabled = false
+NSAutomaticDashSubstitutionEnabled = false
+# Full keyboard access for all controls (e.g. Tab in modal dialogs)
+AppleKeyboardUIMode = 3
+NSAutomaticSpellingCorrectionEnabled = false
+AppleShowAllExtensions = true
+# Don't make the cursor bigger when it moves fast
+CGDisableCursorLocationMagnification = true
+InitialKeyRepeat = 15
+KeyRepeat = 2
+
+[bootstrap.macos.defaults."com.apple.finder"]
+AppleShowAllFiles = true
+# Search the current folder by default
+FXDefaultSearchScope = "SCcf"
+FXEnableExtensionChangeWarning = false
+FXPreferredViewStyle = "clmv"
+
+[bootstrap.macos.defaults."com.apple.dock"]
+tilesize = 36
+autohide = true
+# Don't rearrange Spaces based on most recent use
+mru-spaces = false
+
+[bootstrap.macos.defaults."com.apple.screencapture"]
+target = "clipboard"
+
+# Disable Cmd-M. `path` adds to the dictionary rather than replacing other shortcuts.
+[[bootstrap.macos.defaults_entries]]
+domain = "NSGlobalDomain"
+key = "NSUserKeyEquivalents"
+path = ["Minimize"]
+value = "\u0000"
+
+[[bootstrap.macos.defaults_entries]]
+domain = "NSGlobalDomain"
+key = "NSUserKeyEquivalents"
+path = ["Minimise"]
+value = "\u0000"
+
+[bootstrap.mise_shell_activate]
+fish = true
+
+[bootstrap.hooks]
+# mise can install packages without Homebrew, but we want the brew CLI too
+pre-packages = '[ -x /opt/homebrew/bin/brew ] || /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"'
+post-defaults = [
+  "chflags nohidden ~/Library",
+  "killall Finder Dock SystemUIServer || true",
+]

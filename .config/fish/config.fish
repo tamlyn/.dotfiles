@@ -18,9 +18,6 @@ set __fish_git_prompt_color_upstream_behind red
 # Autojump
 [ -f /opt/homebrew/share/autojump/autojump.fish ]; and source /opt/homebrew/share/autojump/autojump.fish
 
-# ASDF version manager
-source (brew --prefix asdf)/libexec/asdf.fish
-
 # Android
 set --export ANDROID $HOME/Library/Android;
 set --export ANDROID_HOME $ANDROID/sdk;
@@ -37,3 +34,6 @@ fish_add_path /Users/tamlyn/.antigravity/antigravity/bin
 
 # Added by Antigravity CLI installer
 set -gx PATH "/Users/tamlyn/.local/bin" $PATH
+# >>> mise:activate >>> managed by mise — do not edit between markers
+mise activate fish | source
+# <<< mise:activate <<<

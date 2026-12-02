@@ -6,6 +6,8 @@ Execute with
 
     bash <(curl -s https://raw.githubusercontent.com/tamlyn/.dotfiles/master/provision.sh)
 
+This installs mise and runs `mise bootstrap` against `mise.toml`, which declares packages, symlinks, macOS defaults and the login shell. Re-run `mise bootstrap` from `~/.dotfiles` after changing it.
+
 ## Manual steps
 
 ### SSH key
