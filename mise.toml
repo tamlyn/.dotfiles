@@ -49,6 +49,7 @@
 "~/.gitignore" = {}
 "~/.config/fish" = {}
 "~/.config/karabiner" = {}
+"~/.config/mise/config.toml" = {}
 
 [bootstrap.user]
 login_shell = "fish"
